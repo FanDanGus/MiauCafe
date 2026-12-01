@@ -557,7 +557,7 @@ footer nav a {
   .burguerMenu{
     display: block ;
   }
-  nav ul{
+  header nav ul{
     display: none ;
   }
 }
